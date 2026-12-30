@@ -4,15 +4,15 @@
 
 I'm a Computer Science Engineering student passionate about building web applications, learning new technologies, and contributing to open-source projects.
 
-- 🌱 Currently learning **MERN Stack Development and Data Structures & Algorithms**
-- 💻 Interested in **Full Stack Web Development**
-- 🚀 Building projects and improving my development skills
-- 🤝 Preparing to contribute to **GirlScript Summer of Code (GSSoC) 2027**
-- 📫 GitHub: [@mouli-os](https://github.com/mouli-os)
+-  Currently learning **MERN Stack Development and Data Structures & Algorithms**
+-  Interested in **Full Stack Web Development**
+-  Building projects and improving my development skills
+-  Preparing to contribute to **GirlScript Summer of Code (GSSoC) 2027**
+-  GitHub: [@mouli-os](https://github.com/mouli-os)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 - C++
@@ -40,7 +40,7 @@ I'm a Computer Science Engineering student passionate about building web applica
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 1. GitFinder – GitHub Profile Finder
 A React application to explore GitHub profiles and repositories.
@@ -58,7 +58,7 @@ A campus-focused web application developed as a full-stack project.
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mouli-os&show_icons=true&theme=tokyonight)
 
@@ -66,10 +66,10 @@ A campus-focused web application developed as a full-stack project.
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 - GitHub: [mouli-os](https://github.com/mouli-os)
 
 ---
 
-⭐ Thanks for visiting my profile! I'm always learning and building something new.
+ Thanks for visiting my profile! I'm always learning and building something new.
