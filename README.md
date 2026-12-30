@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there, I'm Mouli Saxena 👋
 
-<!--
-**mouli-os/mouli-os** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | MERN Stack Developer | Open Source Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about building web applications, learning new technologies, and contributing to open-source projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **MERN Stack Development and Data Structures & Algorithms**
+- 💻 Interested in **Full Stack Web Development**
+- 🚀 Building projects and improving my development skills
+- 🤝 Preparing to contribute to **GirlScript Summer of Code (GSSoC) 2027**
+- 📫 GitHub: [@mouli-os](https://github.com/mouli-os)
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- C++
+- JavaScript
+- Python
+- HTML
+- CSS
+
+**Frontend**
+- React.js
+- Vite
+- HTML5
+- CSS3
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 1. GitFinder – GitHub Profile Finder
+A React application to explore GitHub profiles and repositories.
+
+- Search GitHub users and explore repositories.
+- View repository analytics and compare profiles.
+- Includes a responsive interface and loading states.
+
+[View Repository](https://github.com/mouli-os/github-profile-finder) | [Live Demo](https://github-profile-finder-1-mpoy.onrender.com)
+
+### 2. Campus Connect
+A campus-focused web application developed as a full-stack project.
+
+[View GitHub Profile and Projects](https://github.com/mouli-os)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mouli-os&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mouli-os&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: [mouli-os](https://github.com/mouli-os)
+
+---
+
+⭐ Thanks for visiting my profile! I'm always learning and building something new.
