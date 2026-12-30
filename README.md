@@ -60,10 +60,17 @@ A campus-focused web application developed as a full-stack project.
 
 ##  GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mouli-os&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mouli-os&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mouli-os&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouli-os&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mouli-os&theme=tokyonight" alt="GitHub Streak" />
+</p>
 ---
 
 ##  Let's Connect
