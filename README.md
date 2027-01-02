@@ -58,14 +58,13 @@ A full-stack campus-focused web application.
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mouli-os&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mouli-os&layout=compact&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=mouli-os&theme=tokyonight)
----
 
 ## Let's Connect
 
