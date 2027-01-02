@@ -12,7 +12,7 @@ I'm a Computer Science Engineering student passionate about building web applica
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 - C++
@@ -65,7 +65,6 @@ A full-stack campus-focused web application.
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mouli-os&layout=compact&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=mouli-os&theme=tokyonight)
-
 ---
 
 ## Let's Connect
